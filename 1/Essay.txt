@@ -1,0 +1,18 @@
+1. What is the difference between forEach and for...of? When would you use each?
+               forEach is an array method 
+               for of  >>used for diffrent types one of them is array
+
+             
+2. What is hoisting and what is the Temporal Dead Zone (TDZ)? Explain with examples. (0.5 Grade)
+      .declartions for variables and functions are known before running the program so they live in Temporal Dead zone 
+      .for let const  they are hoisted without intiliztion  , but var and function are intialized
+3. What are the main differences between == and ===? (0.5 Grade)
+              == compare values , === compare values and types
+
+4. Explain how try-catch works and why it is important in async operations. (0.5 Grade) 
+       it try to do something and then if error happend catch it and displays it , 
+       it's useful because we typical know that specific error happened here 
+
+5. What’s the difference between type conversion and coercion? Provide examples of each. (0.5 Grade)
+                    conversion >> to cast changin of type
+                    coercion >> when js decide what type for data for ex "x"  + 1 >>dealing with 1 as string

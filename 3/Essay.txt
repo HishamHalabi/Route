@@ -1,0 +1,29 @@
+1.What is the Node.js Event Loop? 
+           Aloop of some events runneb by main thread  
+           the events are
+                 1. run sync code via main thread
+                 2.run micro and macro tasks via libuv
+                 3.repeat = loop 
+
+2. What is Libuv and What Role Does It Play in Node.js? 
+         Libuv is to run/decide how asycn work will be done via worker threads and os
+         role in Node  :  same  as i said plus it was added to handle things that js originaly dont 
+
+3. How Does Node.js Handle Asynchronous Operations Under the Hood? 
+          1.run micro tasks  (•	process.nextTick (highest priority) , Promise.then ,process.nextTick )
+          2.run macro tasks (setTimeout  , Setinterval . setImmediate ,  I/O ,Close events)
+          >> using worker threads and the thier callbacks after tha run on main threads  
+            
+
+4. What is the Difference Between the Call Stack, Event Queue, and Event Loop in Node.js? 
+         call stack belong to main thread running sync code , 
+        event queue is for microtasks and macro tasks that contain call backs to run , 
+       event loop is the processs of running sync (check and run ) , then micro then macro and repeat
+
+5. What is the Node.js Thread Pool and How to Set the Thread Pool Size? 
+        thread managed by libuv to run async work  ,
+         UV_THREADPOOL_SIZE=8  
+         
+      
+6. How  Does Node.js Handle Blocking and Non-Blocking Code Execution? 
+        Blocing via main thread , non blocking via event loop and libuv  as i explained before

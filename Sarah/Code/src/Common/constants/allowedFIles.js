@@ -1,0 +1,1 @@
+export const profile = ["image/jpeg" , "image/png"] ; 

@@ -1,0 +1,21 @@
+OTP >> one time password
+pls read code
+
+flow  
+   Read the otp object  ,  function sendOtp ,verify in otpService
+
+_______________________________________Tokens Handling______________________________________________
+when u logout or change credentials>>  so how to stop tokens
+    at user model we should have last update and we should use it .... 
+    logoutAll >> 
+      _________________________
+   but stoping specific token (i.e for some device so i can't block all)
+   so we store tokens in DB (some ref to user  ,  token ,TTL) >> if any token in it so this token has expired
+   
+
+
+what's TTL >> time to live  >>  it mean this object will be deleted after some time from DB
+__________________________________________________________________________________________
+         helmet module for saving response from man in the middle that could for example add html page on the returned html page in response 
+_____________________________________________________________________________________
+express rate limit

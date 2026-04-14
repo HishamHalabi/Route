@@ -1,0 +1,23 @@
+Login with Google
+   FrontEnd talk with google to talk some idToken and send it to me   (jwt.io to see payload)
+   i ask google if this is valid token
+   if it's valid i'll create user if not exist and return accees,ref tokens
+   
+    how ? 
+       Open google console >> ...... >>
+                  finaly u'll detect the url that frontEnd will talk to this server from
+                  u'll get clientId  >> this ID front 'll need to be able to talk with google and take token
+                  front will send the token to backend and backend also 'll use the clientId to verify and decode idToken from google
+                  the idToken 'll have data to create user if needed  like (email , ...)
+
+
+      so steps for server side 
+      verify token
+      go ahead
+                  
+
+
+
+   cors is to make whose frontEnd talk to Backend
+
+Cashing 
